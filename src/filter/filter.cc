@@ -8,6 +8,7 @@
 #include "gpupixel/filter/filter.h"
 #include "core/gpupixel_context.h"
 #include "gpupixel/gpupixel.h"
+#include "gpupixel/filter/mosaic_filter.h"
 #include "utils/logging.h"
 #include "utils/util.h"
 namespace gpupixel {
@@ -49,7 +50,8 @@ init_filter_factory() {
   // factory["ToonFilter"] = ToonFilter::Create;
   // factory["SmoothToonFilter"] = SmoothToonFilter::Create;
   // factory["PosterizeFilter"] = PosterizeFilter::Create;
-  // factory["PixellationFilter"] = PixellationFilter::Create;
+  factory["PixellationFilter"] = PixellationFilter::Create;
+  factory["MosaicFilter"] = MosaicFilter::Create;
   // factory["SketchFilter"] = SketchFilter::Create;
   // factory["GlassSphereFilter"] = GlassSphereFilter::Create;
   // factory["SphereRefractionFilter"] = SphereRefractionFilter::Create;
